@@ -1,7 +1,8 @@
 ## Instalação 
 
+## Arquivos Docker
 
-## Dockerfile - Python
+### Dockerfile - Python
 
 `FROM python:3`
 
@@ -21,7 +22,7 @@
 
 `COPY . /app/`
 
-## docker-compose.yml
+### docker-compose.yml
 `version: "3.9"`
    
 `services:`
@@ -55,17 +56,19 @@
     `depends_on:`
       `- db`
 
-
 ## Comandos
 
-### Start
-- docker-compose up -d (-d Libera o cursor) (Start todos os container via docker-compose)
-- docker start ID (ID pode ser os 4 primeiros) 
+### Start/Up
+- docker-compose up -d (-d Libera o cursor) - Start via docker-compose.yml
+- docker start ID (ID pode ser os 4 primeiros) - Start somente o container referente ao ID 
 
 ### Listar
-- docker container ls/list/ps -a
+- docker container ls/ps -a
 - docker-compose ps -a
 
-### Parar
-- docker-compose down (Paralisa e remove todos os container/rede/imagens e volumes)
-- docker stop ID (ID pode ser os 4 primeiros) 
+### Stop/Down
+- docker-compose down (Paralisa e remove todos os container/rede/imagens/volumes)
+- docker stop ID (ID pode ser os 4 primeiros) - Stop somente o container referente ao ID 
+
+
+
