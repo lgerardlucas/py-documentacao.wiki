@@ -63,12 +63,16 @@
 - docker start ID (ID pode ser os 4 primeiros) - Start somente o container referente ao ID 
 
 ### Listar
-- docker container ls/ps -a
+- docker container ls/ps -a (-a mostra todos executando ou não!)
+- docker ps -a 
 - docker-compose ps -a
 
 ### Stop/Down
 - docker-compose down (Paralisa e remove todos os container/rede/imagens/volumes)
 - docker stop ID (ID pode ser os 4 primeiros) - Stop somente o container referente ao ID 
 
+### Informações
+- docker info - Informações gerais de todos os containers
+- docker stats - Informações exatas refererente a memória, CPU e outros
 
 
