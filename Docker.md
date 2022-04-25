@@ -75,4 +75,7 @@
 - docker info - Informações gerais de todos os containers
 - docker stats - Informações exatas refererente a memória, CPU e outros
 
+### Deletar
+- docker rmi (nome da imagem) - Deletar imagens
+- docker rm $(docker ps -a -f status=exited -q) - Deletar uma lista
 
